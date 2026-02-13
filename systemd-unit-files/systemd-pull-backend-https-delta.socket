@@ -1,0 +1,8 @@
+[Unit]
+Description=Disk Image Delta Updater Socket
+
+[Socket]
+ListenStream=/run/systemd/io.systemd.PullWorker/https+delta
+FileDescriptorName=varlink
+SocketMode=0666
+Accept=yes

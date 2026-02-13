@@ -1,0 +1,7 @@
+[Unit]
+Description=Disk Image Delta Updater Service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/systemd-sysupdate-delta-updater
+
