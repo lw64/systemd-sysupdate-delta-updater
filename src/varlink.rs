@@ -41,7 +41,7 @@ struct PullArgs {
 #[derive(Debug, Deserialize)]
 #[serde(tag = "method", content = "parameters")]
 enum PullWorkerMethod {
-    #[serde(rename = "io.systemd.PullWorker.Pull")]
+    #[serde(rename = "io.systemd.PullWorker.PullFile")]
     Pull(PullArgs),
 }
 
